@@ -27,3 +27,12 @@ a { color: var(--red); }
 nav.lang a { text-decoration: none; font-weight: 600; }
 footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 ul { padding-left: 1.2em; }
+.legal { margin: 8px 0 0; padding: 4px 16px 12px; border: 1px solid var(--line); border-left: 3px solid var(--red); border-radius: 6px; }
+.legal h2 { border-top: 0; margin-top: 12px; padding-top: 0; }
+.legal dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 10px 0; }
+.legal dt { font-weight: 600; }
+.legal dd { margin: 0; overflow-wrap: anywhere; }
+.legal .note { color: var(--muted); margin: 8px 0 0; }
+@media (max-width: 420px) { .legal dl { grid-template-columns: 1fr; gap: 0; } .legal dd { margin-bottom: 8px; } }
+footer nav.foot { display: flex; gap: 6px 14px; flex-wrap: wrap; margin-top: 8px; }
+footer nav.foot a { text-decoration: none; font-weight: 600; }
